@@ -278,7 +278,7 @@ function injectServersIntoHtml(html) {
 // Each entry is a raw.githack base for a repo/fork hosting an identical copy of game/.
 // Tried in order; if one fails (rate limit, down, etc.) the next is used automatically.
 const GX_SOURCES = [
-    'https://raw.githack.com/centralmacatuba/GX-Launcher/main',
+    'https://raw.githack.com/central-macatuba/GX-Launcher/main',
     'https://raw.githack.com/XENOTECH-X/GX-Launcher.github.io/main',
     'https://raw.githack.com/GX-Launcher/GX-Launcher.github.io/main',
     // add more fork URLs here as you create them, e.g.:
@@ -468,7 +468,7 @@ async function playGame() {
     } else if (method === 'data-uri') {
         try {
             const folder  = _selectedVersion.split('/').map(encodeURIComponent).join('/');
-            const cdnBase = 'https://raw.githack.com/centralmacatuba/GX-Launcher/main/' + folder + '/';
+            const cdnBase = 'https://raw.githack.com/central-macatuba/GX-Launcher/main/' + folder + '/';
             const gameUrl = cdnBase + 'index.html';
 
             const loaderHtml = `<!DOCTYPE html>
